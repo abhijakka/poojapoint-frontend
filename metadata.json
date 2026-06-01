@@ -1,0 +1,8 @@
+{
+  "name": "Poojapoint",
+  "description": "An authentic high-density e-commerce marketplace specializing in crystals, incense dhoop logs, handcrafted Vedic brass idols, and home sanctuary decor items with dynamic cart checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
